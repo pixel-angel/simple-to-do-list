@@ -1,0 +1,102 @@
+body{
+    background-color: #203c3d;
+}
+
+.todo{
+    width:100%;
+    max-width: 540px;
+    margin:100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius:18px;
+    background-color: #fff4e8;
+    color: #203c3d;
+}
+
+.todo h2{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap:10px;
+    background-color: #203c3d;
+    padding: 18px;
+    border-radius: 30px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #fff4e8;
+}
+.todo h2 img{
+    height: 22px;
+}
+
+.row{
+    display: flex;
+    /* justify-content: space-between; */
+    /* gap:20px; */
+    margin-bottom: 30px;
+    background-color: #c3b9af;
+}
+.row input{
+    /* width: 100%; */
+    flex:1;
+    height:30px;
+    font-size: 18px;
+    padding:10px;
+    outline: none;
+    background-color: #c3b9af;
+    border:none;
+}
+.row button{
+    border:none;
+    outline:none;
+    padding:16px 20px;
+    letter-spacing: 2px;
+    background-color: #203c3d;
+    color:#fedab8;
+    cursor: pointer;
+}
+
+ul li{
+    list-style: none;
+    font-size:17px;
+    letter-spacing: 2px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+ul li::before{
+    content: '';
+    position:absolute;
+    height:28px;
+    width:28px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top:11px;
+    left:8px;
+}
+
+ul li.checked{
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url(images/checked.png);
+}
+ul li span{
+    position:absolute;
+    right:0;
+    top:5px;
+    width:40px;
+    height:40px;
+    font-size: 22px;
+    font-weight: 500;
+    color:#203c3d;
+    line-height: 40px;
+    text-align: center;
+}
+ul li span:hover{
+    background-color: #203c3d;
+    color:#c3b9af;
+    border-radius: 50%;
+}
